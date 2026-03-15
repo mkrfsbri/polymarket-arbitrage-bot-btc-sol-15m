@@ -1,0 +1,10 @@
+# Rust build output
+/target/
+
+# Environment / secrets
+.env
+
+# Generated runtime caches
+.discovery_cache.json
+.clob_market_cache.json
+positions.json
